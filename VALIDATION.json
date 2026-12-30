@@ -1,0 +1,115 @@
+{
+  "case": "Amirhossein Toghiani",
+  "research_date": "2026-12-29",
+  "drafts": 1500,
+  "exact_unique": 1500,
+  "normalized_without_mentions_hashtags_unique": 1500,
+  "distinct_first_5_words": 159,
+  "distinct_first_8_words": 251,
+  "note": "Each post introduces the person within its first eight words. The original source mappings, mention pool, image content, strong demands, and both text sections are retained. Factual opening sentences and advocacy phrases recur.",
+  "counts": {
+    "normal": {
+      "direct": 400,
+      "reply": 300,
+      "quote": 300
+    },
+    "premium": {
+      "direct": 200,
+      "reply": 150,
+      "quote": 150
+    }
+  },
+  "reply_split": {
+    "normal": {
+      "L1": 180,
+      "L2": 120
+    },
+    "premium": {
+      "L1": 90,
+      "L2": 60
+    }
+  },
+  "weighted_lengths": {
+    "normal_direct": [
+      271,
+      280
+    ],
+    "normal_reply": [
+      271,
+      280
+    ],
+    "normal_quote": [
+      272,
+      280
+    ],
+    "premium_direct": [
+      833,
+      1063
+    ],
+    "premium_reply": [
+      838,
+      1002
+    ],
+    "premium_quote": [
+      837,
+      958
+    ]
+  },
+  "normal_hashtag_counts": {
+    "3": 167,
+    "2": 833
+  },
+  "mention_counts": {
+    "@UNWatch": 99,
+    "@UNHumanRights": 104,
+    "@NoaMagid": 104,
+    "@marklevinshow": 101,
+    "@emilykschrader": 105,
+    "@nypost": 98,
+    "@UN_HRC": 90,
+    "@CBSNews": 97,
+    "@PahlaviComms": 108,
+    "@ABC": 91,
+    "@amnesty": 99,
+    "@HillelNeuer": 107,
+    "@AmnestyIran": 101,
+    "@EP_President": 105,
+    "@hrw": 91
+  },
+  "quote_sources": "L1 only",
+  "x_link_coverage": {
+    "L1": 20,
+    "L2": 22
+  },
+  "images": {
+    "poster_fa.png": "6616465c777b1a005842e7d82dee8b9aa465e3aeed536ccb438e2c02f12216fb",
+    "poster_en_01.png": "9b85d97489d301c2f48e27dce77e776b0a82a0557188ea0e4e38d450105c1cd2",
+    "poster_en_02.png": "012f17e96a993b92665d49d1ee8aefda71acc8bf16bdae59d1fccf27014183b0",
+    "poster_en_03.png": "64a67081777c066ff6ea42eb7aacdccf6dc8d72e929ea882e962b03debc89efa",
+    "poster_en_04.png": "38bc8ad6500a7af679faffdbe7888222b0d6ef425caf06b4e66c4ac05f0e2cff",
+    "poster_en_05.png": "5e078730a903c042b79e54f823ef8a0e2b479013e0d0203439f0d84d415c993a",
+    "poster_en_06.png": "835538d99789ec42ae7bed01473f38b7da19f9c579ec1d417f224e9ab3fe2a4f",
+    "poster_en_07.png": "10f3113f321759a2fc75614ce8ec9cfe57171ac4cb561ceef93ee15d40ffae07",
+    "poster_en_08.png": "70c6d4eee1c2eb2c53bd70bcf77def89d6e46d02cff1bb45c85757972fbd4bc5",
+    "poster_en_09.png": "e117140ce8bed8e33b79e74b8f11036ee21d2fc12719182315d484f0f9a03a06",
+    "poster_en_10.png": "7656e91ab1580c2aa56ca20940d1a3f711bc4a534ec9a999d539b1384992122d",
+    "poster_en_11.png": "f8dd8fbc3e72b521a466c08b6ba6d0fa6fb877d572134a26b53c51bf1cc1c45b",
+    "poster_en_12.png": "59f37a66515ac1dd13edf17cb66b385314c263614e7ba190ea972ee8f8bf7772",
+    "poster_en_13.png": "99f143ed7dcdc2488b2ece1880961426e2396cf6dd09cd7f2b53cc59fd369cd1",
+    "poster_en_14.png": "f791f0e7bb0ce38cee594259185b6bf3e3e7fc5847f40f9c0a3a65ca42c69d57",
+    "poster_en_15.png": "c6343759ec0250991c877c54641a55292f2ac8a0990508cec1f6bd85903ce717",
+    "original_photo_01.png": "9e707e573b34b1346e8844ec93f9d9764e37d79fa578bc7c12c1b6482b5e9327",
+    "original_photo_02.png": "87b506c05c45019084e8e39a1a61f321fee3ee79bd724aa15f415e379e9a2369"
+  },
+  "syntax_check": "Node JS syntax check passed",
+  "browser_test": "Live rendering unavailable; JavaScript DOM simulation passed.",
+  "inline_english_name_hashtag": 1500,
+  "explicit_halt_overturn_release_demands": 1500,
+  "all_reference_mappings_unchanged": true,
+  "ui_test": "DOM simulation: Normal and Premium random selection, repeat avoidance, quote filter, scroll callback and sticky/gold CSS verified. Live browser rendering unavailable: Chromium executable missing.",
+  "png_images": 18,
+  "converted_images_pixel_identical": 17,
+  "original_png_preserved": 1,
+  "name_in_first_eight_words": 1500,
+  "no_third_person_pronoun_before_name": 1500
+}
